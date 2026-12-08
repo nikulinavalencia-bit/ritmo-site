@@ -140,7 +140,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .bars i{flex:1;height:var(--h);background:linear-gradient(#ffaa32,#f04a00);border-radius:2px 2px 0 0}
 .tile.photo{padding:0;background:url(/ui-photo.webp) center/cover}
 .rows{list-style:none;margin:6px 0 0;padding:0}.rows li{display:flex;justify-content:space-between;gap:6px;padding:4px 0;border-bottom:1px solid #2b2c30;white-space:nowrap}.rows li span:first-child{overflow:hidden;text-overflow:ellipsis}.rows li span:last-child{color:var(--gold)}
-.switch{left:4px;top:447px;width:410px;display:flex;flex-wrap:wrap;gap:5px;justify-content:center;pointer-events:auto}
+.switch{left:-52px;top:447px;width:404px;flex-wrap:nowrap!important;display:flex;flex-wrap:wrap;gap:5px;justify-content:center;pointer-events:auto}
 .switch button{border:1px solid var(--line);background:rgba(14,15,16,.75);border-radius:20px;padding:3px 10px;font-size:11.5px;line-height:1.5}
 .switch button[aria-selected=true]{border-color:var(--orange);color:var(--gold);background:rgba(255,120,0,.16)}
 
@@ -159,7 +159,7 @@ button{font:inherit;color:inherit;cursor:pointer}
  .rig-wrap{order:3;max-width:640px;height:calc(515px*var(--kr,.9))}
  .scene,.rig{left:0;top:0;transform-origin:0 0}
  .scene{transform:scale(var(--ks,.45))}.rig{transform:scale(var(--kr,.9))}
- .switch button{font-size:13px;padding:6px 12px}.switch{top:430px}
+ .switch button{font-size:13px;padding:6px 12px}.switch{top:430px;left:4px;width:420px;flex-wrap:wrap!important}
  .dirs small{white-space:normal}
  .hero-note{position:static;order:4;width:auto;padding:6px 20px 0}
  .dirs{position:static;order:5;height:auto;grid-template-columns:repeat(3,1fr);padding:18px 12px;margin:0}
@@ -304,3 +304,5 @@ dialog video,dialog iframe{width:100%;aspect-ratio:16/9;border:0;background:#000
 .dev-ph .sb,.dev-ph .st{display:none}.dev-ph .sn{font-size:6px;letter-spacing:.08em}.dev-tab .st{max-width:100%;font-size:clamp(9px,1.4vw,24px)}
 @media(max-width:700px){.giant{white-space:normal;font-size:15vw;line-height:.92;padding:0 8px}.time .giant{font-size:34vw}.sec-grid{padding-top:22vw}.phead .wrap{padding-top:8vw}}
 @media(max-width:1099px){.rail{transition:opacity .3s,visibility .3s}.rail:not(.show){opacity:0;visibility:hidden}}
+
+@media(min-width:1100px){.rig{z-index:auto}.switch{z-index:6}}
