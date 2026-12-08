@@ -22,7 +22,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 /* header */
 .top{position:fixed;inset:0 0 auto;z-index:60;height:var(--head);border-bottom:1px solid var(--line2);transition:background .3s,backdrop-filter .3s;background:rgba(12,13,14,.55)}
-.top.solid{background:rgba(27,28,31,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top.solid{background:rgba(27,28,31,.82)}
+.top::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}
+.top.solid::before{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .top-in{height:100%;display:flex;align-items:center;gap:20px;padding:0 clamp(16px,4.9vw,82px)}
 .logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-family:'RDisplay';font-weight:800;font-size:clamp(26px,2.2vw,37px);letter-spacing:.01em;line-height:1}
 .logo svg{width:1.3em;height:1.15em;flex:none}
@@ -59,8 +61,8 @@ button{font:inherit;color:inherit;cursor:pointer}
  .menu.open{display:flex}.menu .only-m{display:block}
  .menu>li{border-bottom:1px solid var(--line2)}
  .menu a,.menu button{width:100%;justify-content:space-between;padding:14px 0}
- .drop{position:static;opacity:1;visibility:visible;transform:none;display:none;background:none;border:0;box-shadow:none;padding:0 0 10px 12px}
- .has-drop.open .drop{display:block}.has-drop:focus-within:not(.open) .drop{display:none}
+ .menu .drop{position:static;min-width:0;opacity:1;visibility:visible;transform:none;display:none;background:none;border:0;box-shadow:none;padding:0 0 10px 12px}
+ .menu .has-drop.open .drop{display:block}.menu .has-drop:focus-within:not(.open) .drop{display:none}
  .top-right{margin-left:auto}
 }
 @media(max-width:620px){.top .top-right>.btn{display:none}}
