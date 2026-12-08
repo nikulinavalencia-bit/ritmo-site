@@ -1,46 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://ritmo-ops.com/</loc>
-    <lastmod>2026-10-24</lastmod>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://ritmo-ops.com/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://ritmo-ops.com/ru.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ritmo-ops.com/en.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://ritmo-ops.com/uk.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ritmo-ops.com/"/>
-  </url>
-  <url>
-    <loc>https://ritmo-ops.com/ru.html</loc>
-    <lastmod>2026-10-24</lastmod>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://ritmo-ops.com/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://ritmo-ops.com/ru.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ritmo-ops.com/en.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://ritmo-ops.com/uk.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ritmo-ops.com/"/>
-  </url>
-  <url>
-    <loc>https://ritmo-ops.com/en.html</loc>
-    <lastmod>2026-10-24</lastmod>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://ritmo-ops.com/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://ritmo-ops.com/ru.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ritmo-ops.com/en.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://ritmo-ops.com/uk.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ritmo-ops.com/"/>
-  </url>
-  <url>
-    <loc>https://ritmo-ops.com/uk.html</loc>
-    <lastmod>2026-10-24</lastmod>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://ritmo-ops.com/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://ritmo-ops.com/ru.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ritmo-ops.com/en.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://ritmo-ops.com/uk.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ritmo-ops.com/"/>
-  </url>
-  <url><loc>https://ritmo-ops.com/restaurantes.html</loc><lastmod>2026-09-25</lastmod><priority>0.9</priority></url>
-  <url><loc>https://ritmo-ops.com/comercio.html</loc><lastmod>2026-09-25</lastmod><priority>0.8</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ritmo-ops.com/</loc></url>
+  <url><loc>https://ritmo-ops.com/solutions.html</loc></url>
+  <url><loc>https://ritmo-ops.com/websites.html</loc></url>
+  <url><loc>https://ritmo-ops.com/crm.html</loc></url>
+  <url><loc>https://ritmo-ops.com/erp.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ai-office.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ai-agents.html</loc></url>
+  <url><loc>https://ritmo-ops.com/analytics.html</loc></url>
+  <url><loc>https://ritmo-ops.com/finance.html</loc></url>
+  <url><loc>https://ritmo-ops.com/integrations.html</loc></url>
+  <url><loc>https://ritmo-ops.com/automation.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ops.html</loc></url>
+  <url><loc>https://ritmo-ops.com/docs.html</loc></url>
+  <url><loc>https://ritmo-ops.com/cases.html</loc></url>
+  <url><loc>https://ritmo-ops.com/about.html</loc></url>
+  <url><loc>https://ritmo-ops.com/contacts.html</loc></url>
+  <url><loc>https://ritmo-ops.com/privacidad.html</loc></url>
+  <url><loc>https://ritmo-ops.com/legal.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/</loc></url>
+  <url><loc>https://ritmo-ops.com/en/solutions.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/websites.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/crm.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/erp.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/ai-office.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/ai-agents.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/analytics.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/finance.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/integrations.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/automation.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/ops.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/docs.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/cases.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/about.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/contacts.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/privacidad.html</loc></url>
+  <url><loc>https://ritmo-ops.com/en/legal.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/solutions.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/websites.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/crm.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/erp.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/ai-office.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/ai-agents.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/analytics.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/finance.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/integrations.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/automation.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/ops.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/docs.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/cases.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/about.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/contacts.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/privacidad.html</loc></url>
+  <url><loc>https://ritmo-ops.com/ru/legal.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/solutions.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/websites.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/crm.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/erp.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/ai-office.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/ai-agents.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/analytics.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/finance.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/integrations.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/automation.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/ops.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/docs.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/cases.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/about.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/contacts.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/privacidad.html</loc></url>
+  <url><loc>https://ritmo-ops.com/uk/legal.html</loc></url>
+  <url><loc>https://ritmo-ops.com/restaurantes.html</loc></url>
+  <url><loc>https://ritmo-ops.com/comercio.html</loc></url>
 </urlset>
